@@ -1,6 +1,6 @@
 ### Hi, I'm Alexa 👋
 
-**Fractional Head of Marketing, GTM and marketing ops leader. I build the go-to-market engine, and the AI systems that run it.**
+**Fractional marketing leader: Head of Marketing, GTM and marketing ops. I build the go-to-market engine, and the AI systems that run it.**
 
 Ten-plus years across health AI, digital health, biopharma software and B2B SaaS, often as the first marketing leader in the room. I run my own practice on a 26-agent AI workforce, and I build the same systems for clients.
 
